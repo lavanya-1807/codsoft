@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f2f5f9;
+  color: #222;
+  line-height: 1.6;
+}
+
+header {
+  background: linear-gradient(to right, #0077b6, #00b4d8);
+  color: #fff;
+  padding: 60px 20px;
+  text-align: center;
+  border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+header p {
+  font-size: 1.3rem;
+  margin-top: 10px;
+}
+
+section {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+section:hover {
+  transform: scale(1.01);
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #0077b6;
+  font-size: 1.8rem;
+  border-left: 5px solid #00b4d8;
+  padding-left: 10px;
+}
+
+.about-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 25px;
+}
+
+.about-content img {
+  width: 180px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.about-content p {
+  flex: 1;
+  font-size: 1.05rem;
+}
+
+.skills ul {
+  list-style: none;
+  columns: 2;
+  padding-left: 10px;
+}
+
+.skills li::before {
+  content: "✔️ ";
+  color: #0077b6;
+}
+
+.skills li {
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.project {
+  margin-bottom: 20px;
+}
+
+.project h3 {
+  color: #023e8a;
+}
+
+.resume a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 12px 20px;
+  background: linear-gradient(to right, #0077b6, #00b4d8);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+.resume a:hover {
+  background: #005f8a;
+}
+
+.contact p {
+  margin: 8px 0;
+  font-weight: 500;
+}
+
+footer {
+  text-align: center;
+  margin-top: 50px;
+  padding: 20px;
+  background: #0077b6;
+  color: white;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
